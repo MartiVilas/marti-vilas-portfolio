@@ -59,6 +59,24 @@
           "cvDescription": "Frontend development and integration of a viewer, analysis features and AI service APIs within a team-built industrial application."
         },
         {
+          "title": "Shared backend for internal applications",
+          "type": "Professional project · I-MAS · In development",
+          "description": "Several internal applications had evolved independently, leaving inconsistent database structures and fragmented data access. I am independently designing and implementing a shared backend with Node.js and TypeScript, with a restructured data model and a modular REST API for the applications to consume. I have also prepared the data migration from the existing database.",
+          "tools": [
+            "Node.js",
+            "TypeScript",
+            "REST API",
+            "Database design"
+          ],
+          "role": "Backend and database design, modular API development, migration preparation, and coordination of backend changes for new application features.",
+          "context": "Consolidating data access across independently developed internal applications.",
+          "result": "Implementation in progress. Application integration, migration validation and production rollout are pending.",
+          "image": "",
+          "url": "",
+          "cvOrder": 0,
+          "cvDescription": ""
+        },
+        {
           "title": "Fabriqer",
           "type": "Professional product",
           "description": "Software for automating machining quotes from 3D files, calculating materials, times, and costs to generate offers ready to send.",
@@ -336,6 +354,24 @@
           "url": "",
           "cvOrder": 1,
           "cvDescription": "Desarrollo frontend e integración de un visualizador, funciones de análisis y APIs de servicios de IA en una aplicación industrial desarrollada en equipo."
+        },
+        {
+          "title": "Backend compartido para aplicaciones internas",
+          "type": "Proyecto profesional · I-MAS · En desarrollo",
+          "description": "Varias aplicaciones internas habían evolucionado por separado, dejando estructuras de datos inconsistentes y acceso fragmentado a la información. Diseño e implemento de forma autónoma un backend compartido con Node.js y TypeScript, con un modelo de datos reestructurado y una API REST modular para que las aplicaciones la consuman. También he preparado la migración desde la base de datos existente.",
+          "tools": [
+            "Node.js",
+            "TypeScript",
+            "REST API",
+            "Database design"
+          ],
+          "role": "Diseño del backend y de la base de datos, desarrollo de la API modular, preparación de la migración y coordinación de los cambios de backend para nuevas funcionalidades.",
+          "context": "Unificación del acceso a datos de aplicaciones internas desarrolladas por separado.",
+          "result": "Implementación en curso. La integración de las aplicaciones, la validación de la migración y el despliegue en producción están pendientes.",
+          "image": "",
+          "url": "",
+          "cvOrder": 0,
+          "cvDescription": ""
         },
         {
           "title": "Fabriqer",
