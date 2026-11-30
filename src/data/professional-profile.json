@@ -22,7 +22,7 @@
       "technology_stack": "React · TypeScript · Node.js · SQL",
       "synopsis_title": "From a functional problem to working software.",
       "synopsis_text": "At I-MAS, I investigate functional needs, assess technical options and implement frontend and backend changes. I integrate them into an existing codebase, submit merge requests and improve the solution through feedback from the team and tech lead.",
-      "portfolio_summary": "My work includes APIs, business logic, database structures and relationships, and frontend integration with AI services in industrial software. I also review other developers’ merge requests. The projects below distinguish professional contributions from personal work.",
+      "portfolio_summary": "My work includes APIs, business logic, database structures and relationships, and frontend integration with AI services in industrial software. I also review other developers’ merge requests. The projects below distinguish professional contributions from personal work. I use AI-assisted development tools across my projects at I-MAS, alongside my own implementation decisions and code review.",
       "spoken_languages": [
         {
           "name": "Catalan",
@@ -43,7 +43,7 @@
       "projects": [
         {
           "title": "Industrial DFM software · AI integration",
-          "type": "Professional contribution · I-MAS",
+          "type": "Professional contribution · I-MAS · In production",
           "description": "Team contribution to a Design for Manufacturability (DFM) application: frontend development and integration of a viewer, analysis features and AI service APIs. My responsibility focuses on connecting these features within the application.",
           "tools": [
             "Frontend",
@@ -52,9 +52,9 @@
           ],
           "role": "Frontend development and service integration",
           "context": "Industrial workflows",
-          "result": "Integrated features within a professional application; client and internal implementation details omitted.",
+          "result": "Application in production at app.protoandgo.es. My contribution focuses on frontend development and service integration within the team-built product.",
           "image": "",
-          "url": "",
+          "url": "https://app.protoandgo.es",
           "cvOrder": 1,
           "cvDescription": "Frontend development and integration of a viewer, analysis features and AI service APIs within a team-built industrial application."
         },
@@ -319,7 +319,7 @@
       "technology_stack": "React · TypeScript · Node.js · SQL",
       "synopsis_title": "Del problema funcional al software que lo resuelve.",
       "synopsis_text": "En I-MAS investigo necesidades funcionales, valoro alternativas técnicas e implemento cambios de frontend y backend. Los integro en el código existente, preparo merge requests y mejoro la solución con el feedback del equipo y del tech lead.",
-      "portfolio_summary": "Mi trabajo incluye APIs, lógica de negocio, estructuras y relaciones de bases de datos e integración frontend con servicios de IA en software industrial. También reviso merge requests de otros desarrolladores. Los proyectos distinguen contribuciones profesionales de trabajo personal.",
+      "portfolio_summary": "Mi trabajo incluye APIs, lógica de negocio, estructuras y relaciones de bases de datos e integración frontend con servicios de IA en software industrial. También reviso merge requests de otros desarrolladores. Los proyectos distinguen contribuciones profesionales de trabajo personal. Utilizo herramientas de IA como apoyo al desarrollo en mis proyectos de I-MAS, junto con mis propias decisiones de implementación y revisión de código.",
       "spoken_languages": [
         {
           "name": "Catalán",
@@ -340,7 +340,7 @@
       "projects": [
         {
           "title": "Software industrial DFM · integración de IA",
-          "type": "Contribución profesional · I-MAS",
+          "type": "Contribución profesional · I-MAS · En producción",
           "description": "Contribución en equipo a una aplicación de análisis de fabricabilidad (DFM): desarrollo frontend e integración de un visualizador, funciones de análisis y APIs de servicios de IA. Mi responsabilidad se centra en conectar estas funcionalidades dentro de la aplicación.",
           "tools": [
             "Frontend",
@@ -349,9 +349,9 @@
           ],
           "role": "Desarrollo frontend e integración de servicios",
           "context": "Flujos de trabajo industriales",
-          "result": "Funcionalidades integradas en una aplicación profesional; se omiten clientes y detalles internos.",
+          "result": "Aplicación en producción en app.protoandgo.es. Mi contribución se centra en el desarrollo frontend y la integración de servicios dentro del producto desarrollado en equipo.",
           "image": "",
-          "url": "",
+          "url": "https://app.protoandgo.es",
           "cvOrder": 1,
           "cvDescription": "Desarrollo frontend e integración de un visualizador, funciones de análisis y APIs de servicios de IA en una aplicación industrial desarrollada en equipo."
         },

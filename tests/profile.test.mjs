@@ -34,7 +34,7 @@ test("industrial case study does not expose client identities or internal format
       industrial,
       /Fabriqer|Proto.?Go|\.step|\.pdf|STEP|PDF|fine.tun|trained models/i,
     );
-    assert.equal(p.projects[0].url, "");
+    assert.equal(p.projects[0].url, "https://app.protoandgo.es");
     assert.equal(p.projects[0].image, "");
   }
 });
